@@ -9,7 +9,7 @@ Woe 03/09
 - hoeveel body's kun je hebben in je document? 1.
 
 
-### Links met handige site
+### Handige links
 - link met alle html elementen enz. https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements
 - link om html te checken. https://validator.w3.org/nu/
 
