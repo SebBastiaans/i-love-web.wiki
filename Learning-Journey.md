@@ -8,6 +8,12 @@ Woe 03/09
 - waar moet je op letten als je een breakdown schets maakt? Je moet erop letten dat je verschillende kleuren gebruikt voor html, css, js. En dat html vakken altijd vierkanten zijn.
 - hoeveel body's kun je hebben in je document? 1.
 
+Ma 08/09
+- Ik heb vandaag met een nieuw groepje een plan gemaakt voor onze squadpage. Er is geanalyseert, en zijn begonnen met bouwen. Er is een schets en een taakverdeling, dus we kunnen nu aan de slag. 
+- 1. Ik heb een nieuw hva gebouw gezien. 2. geleert hoeveel -werk en eetplekken zijn op HVA. 3. Ik heb de eerste stappen in Figma geleert (tekstvakje maken en schrijven).
+- Ik vindt het onderdeel ontwerpen wat bij Figma ter sprake komt interessant. En hoe je een fork maakt met medestudenten.
+- Ik heb nog een vraag hoeveel tijd we over gaan hebben om onze squadpage verder uit te breiden, nadat we ons ontwerp af hebben.
+
 
 ### Handige links
 - link met alle html elementen enz. https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements
