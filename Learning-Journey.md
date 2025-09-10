@@ -14,6 +14,11 @@ Ma 08/09
 - Ik vindt het onderdeel ontwerpen wat bij Figma ter sprake komt interessant. En hoe je een fork maakt met medestudenten.
 - Ik heb nog een vraag hoeveel tijd we over gaan hebben om onze squadpage verder uit te breiden, nadat we ons ontwerp af hebben.
 
+woe 10/09
+- ik heb geleerd dat je naar viewport moet kijken om te weten hoe groot een scherm is, en niet de pixels.
+- Ik heb geleerd dat je met media queries ervoor kan zorgen dat je site zich aanpast met verschillende maten schermen.
+- Ik heb geleerd hoe je over images hovert en dat er dan een naam verschijnt, in code. 
+
 
 ### Handige links
 - link met alle html elementen enz. https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements
