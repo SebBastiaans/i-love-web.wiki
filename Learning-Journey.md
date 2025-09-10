@@ -19,5 +19,6 @@ Ma 08/09
 - link met alle html elementen enz. https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements
 - link om html te checken. https://validator.w3.org/nu/
 - css grid generator. https://cssgrid-generator.netlify.app/
+- kijk hoeveel pixels breed je scherm is. https://whatismyviewport.com/
 
 
