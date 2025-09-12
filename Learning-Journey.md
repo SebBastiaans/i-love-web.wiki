@@ -19,6 +19,10 @@ woe 10/09
 - Ik heb geleerd dat je met media queries ervoor kan zorgen dat je site zich aanpast met verschillende maten schermen.
 - Ik heb geleerd hoe je over images hovert en dat er dan een naam verschijnt, in code. 
 
+vrij 12/09
+-Ik heb feedback gegeven aan [Kayleigh's squadpage](https://github.com/Kayleighhhhh/our-tribe-squad-page/issues/7), over haar html en css. dat de UL's en Div's niet werken.
+-Ik heb feedback ontvangen van Kayleigh, Rowan en mijn teamgenoot. Ik ga mijn font family kleur fixen, en favo icon error.
+-Ik heb nog niet echt bronnen toegevoegd wel handige links. Ik ga in het random kanaal op teams even rondkijken naar verschillende bronnen.
 
 ### Handige links
 - link met alle html elementen enz. https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements
