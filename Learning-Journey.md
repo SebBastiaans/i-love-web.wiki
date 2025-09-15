@@ -24,6 +24,11 @@ vrij 12/09
 -Ik heb feedback ontvangen van Kayleigh, Rowan en mijn teamgenoot. Ik ga mijn font family kleur fixen, en favo icon error.
 -Ik heb nog niet echt bronnen toegevoegd wel handige links. Ik ga in het random kanaal op teams even rondkijken naar verschillende bronnen.
 
+ma 15/09
+- Je kunt met verschillende groottes werken, kleur/contrast en witruimte en posities werken. https://www.smashingmagazine.com/2015/02/design-principles-dominance-focal-points-hierarchy/
+- 1. belangrijke informatie 2. belangrijke details 3. algemene informatie
+- Joshua porter is 'creator of the [What to Wear daily report](http://whattowear.io/) and publisher of [Bokardo.com](http://bokardo.com/)'. http://bokardo.com/principles-of-user-interface-design/
+
 ### Handige links
 - link met alle html elementen enz. https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements
 - link om html te checken. https://validator.w3.org/nu/
