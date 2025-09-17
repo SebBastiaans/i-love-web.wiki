@@ -29,6 +29,11 @@ ma 15/09
 - 1. belangrijke informatie 2. belangrijke details 3. algemene informatie
 - Joshua porter is 'creator of the [What to Wear daily report](http://whattowear.io/) and publisher of [Bokardo.com](http://bokardo.com/)'. http://bokardo.com/principles-of-user-interface-design/
 
+woe 17/09
+- Ik heb geleerd om een Readme te maken.
+- Ik heb geleerd om oude stashes in github te verwerken en op te schonen.
+- Ik heb geleerd om onderdelen codes uit meerdere bestanden, te mergen tot 1.
+
 ### Handige links
 - link met alle html elementen enz. https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements
 - link om html te checken. https://validator.w3.org/nu/
