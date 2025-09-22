@@ -34,6 +34,14 @@ woe 17/09
 - Ik heb geleerd om oude stashes in github te verwerken en op te schonen.
 - Ik heb geleerd om onderdelen codes uit meerdere bestanden, te mergen tot 1.
 
+ma 22/10
+- Ik heb vandaag geleerd om te communiceren met een opdrachtgever.
+- Ik heb vandaag geleerd om een brief en debrief te doen.
+- Ik heb vandaag geleerd om een repo te verwijderen. 
+
+Deze sprint wil ik leren om goed te communiceren en kortsluiten met een opdrachtgever.
+Deze sprint wil ik leren om een website goed te maken op alle formaten schermen.
+
 ### Handige links
 - link met alle html elementen enz. https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements
 - link om html te checken. https://validator.w3.org/nu/
