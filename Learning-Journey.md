@@ -42,6 +42,14 @@ ma 22/10
 Deze sprint wil ik leren om goed te communiceren en kortsluiten met een opdrachtgever.
 Deze sprint wil ik leren om een website goed te maken op alle formaten schermen.
 
+woe 24/10
+- 4 dingen die ik over schetsen heb geleerd zijn: 
+Bij een butten eerst het woord schrijven voor je het vakje tekent. 
+Ik heb geleerd om op de gok ongeveer 5cm te tekenen. 
+Ik heb geleerd dat mijn telefoon groter is dan ik dacht. 
+ik heb geleerd dat schaduw toevoegen zorgt voor een dynamische tekening. 
+
+
 ### Handige links
 - link met alle html elementen enz. https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements
 - link om html te checken. https://validator.w3.org/nu/
