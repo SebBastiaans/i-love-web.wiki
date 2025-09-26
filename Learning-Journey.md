@@ -55,5 +55,6 @@ ik heb geleerd dat schaduw toevoegen zorgt voor een dynamische tekening.
 - link om html te checken. https://validator.w3.org/nu/
 - css grid generator. https://cssgrid-generator.netlify.app/
 - kijk hoeveel pixels breed je scherm is. https://whatismyviewport.com/
+- Hoe deel je je html in. https://css-tricks.com/how-to-section-your-html/
 
 
