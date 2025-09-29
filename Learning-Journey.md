@@ -49,6 +49,13 @@ Ik heb geleerd om op de gok ongeveer 5cm te tekenen.
 Ik heb geleerd dat mijn telefoon groter is dan ik dacht. 
 ik heb geleerd dat schaduw toevoegen zorgt voor een dynamische tekening. 
 
+vrij 26/10
+- Wat heb je geleerd van de code van iemand anders? Hoe een html bestand goed gestructureerd is. Dat ik vaak een article gebruikte, waar een section beter is. Ook heb ik geleerd, dat ik niet overal een class voor hoef te hebben. Ik had een article een class gegeven zonder dat het nodig is
+- Wat vond je van de feedback die je hebt ontvangen? Ik vond het duidelijk en gestructureerd, want er zijn beelden toegevoegd die het ook laten zien en het duidelijk maken.
+- Wat had de ander aan mijn gegeven feedback? Duiding aan de errors in zijn html.
+
+- tip van mentor voor komende periode: zoek uit welke verschillende elementen er zijn, om semantiek in mijn website te houden.
+
 
 ### Handige links
 - link met alle html elementen enz. https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements
