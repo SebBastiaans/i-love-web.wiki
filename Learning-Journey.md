@@ -56,6 +56,11 @@ vrij 26/10
 
 - tip van mentor voor komende periode: zoek uit welke verschillende elementen er zijn, om semantiek in mijn website te houden.
 
+ma 29/10
+- Wat is het verschil tussen flexbox layout en grid layout? Bij flexbox kun je dingen naast elkaar plaatsen, maar op een andere manier, het kan assymetrisch en met verschillende verhoudingen.
+- Wat is default Layout Mode van elk element? Inline of block. Of het onder elkaar staat, of in dezelfde regel.
+- Schrijf op welke Layout Modes je per onderdeel nodig hebt voor het ontwerp van de opdrachtgever. Ik ga grid, flow, flex, multi-column en positioned layouts gebruiken.
+
 
 ### Handige links
 - link met alle html elementen enz. https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements
