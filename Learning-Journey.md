@@ -63,7 +63,8 @@ ma 29/10
 
 
 woe 1/10
-### Leesbare-teksten.html
+- drie eigenschappen van leesbare tekst: font-size 16px, line-height 1.4, max-width voor niet te grote regels.
+- Welke stappen moet je zetten om Mobile First te werken? Op je browser zet je je inspect of mobile grootte om de aanpassingen op klein scherm te zien. In de code zie je media query's met min-width.
 
 ### Handige links
 - link met alle html elementen enz. https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements
