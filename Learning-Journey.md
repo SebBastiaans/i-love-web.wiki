@@ -62,6 +62,9 @@ ma 29/10
 - Schrijf op welke Layout Modes je per onderdeel nodig hebt voor het ontwerp van de opdrachtgever. Ik ga grid, flow, flex, multi-column en positioned layouts gebruiken.
 
 
+woe 1/10
+### Leesbare-teksten.html
+
 ### Handige links
 - link met alle html elementen enz. https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements
 - link om html te checken. https://validator.w3.org/nu/
