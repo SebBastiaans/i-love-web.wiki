@@ -66,6 +66,12 @@ woe 1/10
 - drie eigenschappen van leesbare tekst: font-size 16px, line-height 1.4, max-width voor niet te grote regels.
 - Welke stappen moet je zetten om Mobile First te werken? Op je browser zet je je inspect of mobile grootte om de aanpassingen op klein scherm te zien. In de code zie je media query's met min-width.
 
+vrij 3/10
+- Wat heb je geleerd van de code van iemand anders? Ik heb geleerd dat er in css veel manieren om hetzelfde te krijgen. Ik heb geleerd dat met `min-height: 100vh;` je de hele pagina vult. Ik heb geleerd dat 
+- wat vond je van de feedback die je hebt ontvangen? Met een aantal dingen was ik het niet eens, omdat ik die al heb toegepast. Maar verder wel een paar goede concrete dingen. 
+- Had de ander wat aan mijn feedback?...
+- tip van de mentor: 
+
 ### Handige links
 - link met alle html elementen enz. https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements
 - link om html te checken. https://validator.w3.org/nu/
