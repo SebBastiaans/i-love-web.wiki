@@ -72,6 +72,11 @@ vrij 3/10
 - Had de ander wat aan mijn feedback?...
 - tip van de mentor: 
 
+ma 6/10
+- 3 code conventies: Lucht tussen de regels, tabs en spaties. https://github.com/SebBastiaans/the-client-website/blob/f1f31d0ead7203683d3425083c59dec84e97314d/index.html#L14-L34
+- Je kan je leesbaarheid ook nog verbeteren, door comments erbij te zetten en met <!----> of */ lijnen zetten tussen secties. 
+- Code refactoren is het overzichterlijkere en netter maken van je code, zodat andere en jijzelf beter kan terugkijken in de code. Code conventies zijn de manieren waarop je je code kan refactoren. 
+
 ### Handige links
 - link met alle html elementen enz. https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements
 - link om html te checken. https://validator.w3.org/nu/
