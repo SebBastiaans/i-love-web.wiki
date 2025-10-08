@@ -34,7 +34,8 @@ woe 17/09
 - Ik heb geleerd om oude stashes in github te verwerken en op te schonen.
 - Ik heb geleerd om onderdelen codes uit meerdere bestanden, te mergen tot 1.
 
-ma 22/10
+## Sprint 2
+ma 22/09
 - Ik heb vandaag geleerd om te communiceren met een opdrachtgever.
 - Ik heb vandaag geleerd om een brief en debrief te doen.
 - Ik heb vandaag geleerd om een repo te verwijderen. 
@@ -42,21 +43,21 @@ ma 22/10
 Deze sprint wil ik leren om goed te communiceren en kortsluiten met een opdrachtgever.
 Deze sprint wil ik leren om een website goed te maken op alle formaten schermen.
 
-woe 24/10
+woe 24/09
 - 4 dingen die ik over schetsen heb geleerd zijn: 
 Bij een butten eerst het woord schrijven voor je het vakje tekent. 
 Ik heb geleerd om op de gok ongeveer 5cm te tekenen. 
 Ik heb geleerd dat mijn telefoon groter is dan ik dacht. 
 ik heb geleerd dat schaduw toevoegen zorgt voor een dynamische tekening. 
 
-vrij 26/10
+vrij 26/09
 - Wat heb je geleerd van de code van iemand anders? Hoe een html bestand goed gestructureerd is. Dat ik vaak een article gebruikte, waar een section beter is. Ook heb ik geleerd, dat ik niet overal een class voor hoef te hebben. Ik had een article een class gegeven zonder dat het nodig is
 - Wat vond je van de feedback die je hebt ontvangen? Ik vond het duidelijk en gestructureerd, want er zijn beelden toegevoegd die het ook laten zien en het duidelijk maken.
 - Wat had de ander aan mijn gegeven feedback? Duiding aan de errors in zijn html.
 
 - tip van mentor voor komende periode: zoek uit welke verschillende elementen er zijn, om semantiek in mijn website te houden.
 
-ma 29/10
+ma 29/09
 - Wat is het verschil tussen flexbox layout en grid layout? Bij flexbox kun je dingen naast elkaar plaatsen, maar op een andere manier, het kan assymetrisch en met verschillende verhoudingen.
 - Wat is default Layout Mode van elk element? Inline of block. Of het onder elkaar staat, of in dezelfde regel.
 - Schrijf op welke Layout Modes je per onderdeel nodig hebt voor het ontwerp van de opdrachtgever. Ik ga grid, flow, flex, multi-column en positioned layouts gebruiken.
@@ -76,6 +77,10 @@ ma 6/10
 - 3 code conventies: Lucht tussen de regels, tabs en spaties. https://github.com/SebBastiaans/the-client-website/blob/f1f31d0ead7203683d3425083c59dec84e97314d/index.html#L14-L34
 - Je kan je leesbaarheid ook nog verbeteren, door comments erbij te zetten en met <!----> of */ lijnen zetten tussen secties. 
 - Code refactoren is het overzichterlijkere en netter maken van je code, zodat andere en jijzelf beter kan terugkijken in de code. Code conventies zijn de manieren waarop je je code kan refactoren. 
+
+woe 8/10
+- Ja goeie feedback, ik ga voor de sprint review wat ontwerpen maken om de footer en filter toe te lichten.
+- Wat vinden jullie ervan als de ai zoekfilter een uitklap schermpje wordt, die mee scrollt?
 
 ### Handige links
 - link met alle html elementen enz. https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements
