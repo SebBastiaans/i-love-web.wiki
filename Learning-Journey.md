@@ -70,8 +70,8 @@ woe 1/10
 vrij 3/10
 - Wat heb je geleerd van de code van iemand anders? Ik heb geleerd dat er in css veel manieren om hetzelfde te krijgen. Ik heb geleerd dat met `min-height: 100vh;` je de hele pagina vult. Ik heb geleerd dat 
 - wat vond je van de feedback die je hebt ontvangen? Met een aantal dingen was ik het niet eens, omdat ik die al heb toegepast. Maar verder wel een paar goede concrete dingen. 
-- Had de ander wat aan mijn feedback?...
-- tip van de mentor: 
+- Had de ander wat aan mijn feedback?...?
+- tip van de mentor: Was even naar winkel, en mentor was weg voor de checkout.
 
 ma 6/10
 - 3 code conventies: Lucht tussen de regels, tabs en spaties. https://github.com/SebBastiaans/the-client-website/blob/f1f31d0ead7203683d3425083c59dec84e97314d/index.html#L14-L34
