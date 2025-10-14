@@ -82,6 +82,12 @@ woe 8/10
 - Ja goeie feedback, ik ga voor de sprint review wat ontwerpen maken om de footer en filter toe te lichten.
 - Wat vinden jullie ervan als de ai zoekfilter een uitklap schermpje wordt, die mee scrollt?
 
+13/10
+- Toegankelijkheid van een website is belangrijk voor mensen die beperkt zijn in het visueel zien van een website
+- Voor woensdag moet ik nog de handmatige test doen op mijn website en de bevindingen bijhouden in de wiki.
+- Drie voorbeelden van moeilijke WCAG richtlijnen: Toetsenbord toegankelijkheid, headings hierarchy, en kleur contrast.
+- Ik ga als eerst de WCAG-audit afronden.
+
 ### Handige links
 - link met alle html elementen enz. https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements
 - link om html te checken. https://validator.w3.org/nu/
