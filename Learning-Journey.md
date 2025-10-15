@@ -88,6 +88,10 @@ woe 8/10
 - Drie voorbeelden van moeilijke WCAG richtlijnen: Toetsenbord toegankelijkheid, headings hierarchy, en kleur contrast.
 - Ik ga als eerst de WCAG-audit afronden.
 
+15/10
+quizout
+
+
 ### Handige links
 - link met alle html elementen enz. https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements
 - link om html te checken. https://validator.w3.org/nu/
