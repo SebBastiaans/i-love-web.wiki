@@ -91,6 +91,11 @@ woe 8/10
 15/10
 quizout
 
+27/10
+- Een voorbeeld van een kleurcombinatie met goed contrast, is zwart en wit.
+- De kleurcombinatie die minder goed werkt is, groen en rood. 
+- Ik denk mij minimaal aan AA WCAG level te houden, omdat dit genoeg contrast is en het niet te veel opties afkadert op een website.
+
 
 ### Handige links
 - link met alle html elementen enz. https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements
