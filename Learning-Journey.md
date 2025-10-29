@@ -96,6 +96,10 @@ quizout
 - De kleurcombinatie die minder goed werkt is, groen en rood. 
 - Ik denk mij minimaal aan AA WCAG level te houden, omdat dit genoeg contrast is en het niet te veel opties afkadert op een website.
 
+29/10
+- Ik ga aankomende sprint review meer doorvragen als ze een antwoord geven
+- Ik heb in mijn readme nu ook een screenshot toegevoegd om het duidelijk te laten zien. Ik heb nu ook vergelijkingen van hoe de code eerste was en hoe de code nu is, gemaakt in de readme.
+- Ik wil feedback over of de buttons op mijn site duidelijk zichtbaar zijn (color contrast). Ik wil weten wat zij van het idee vinden om de ai chat uitklapbaar fixed op de site te hebben vinden. Ik wil weten of zij een idee hebben hoe belangrijk accesibility voor hun doelgroep is.
 
 ### Handige links
 - link met alle html elementen enz. https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements
