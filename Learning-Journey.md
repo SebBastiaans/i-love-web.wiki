@@ -82,6 +82,8 @@ woe 8/10
 - Ja goeie feedback, ik ga voor de sprint review wat ontwerpen maken om de footer en filter toe te lichten.
 - Wat vinden jullie ervan als de ai zoekfilter een uitklap schermpje wordt, die mee scrollt?
 
+## Sprint 3
+
 13/10
 - Toegankelijkheid van een website is belangrijk voor mensen die beperkt zijn in het visueel zien van een website
 - Voor woensdag moet ik nog de handmatige test doen op mijn website en de bevindingen bijhouden in de wiki.
