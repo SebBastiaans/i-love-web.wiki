@@ -103,11 +103,18 @@ quizout
 - Ik heb in mijn readme nu ook een screenshot toegevoegd om het duidelijk te laten zien. Ik heb nu ook vergelijkingen van hoe de code eerste was en hoe de code nu is, gemaakt in de readme.
 - Ik wil feedback over of de buttons op mijn site duidelijk zichtbaar zijn (color contrast). Ik wil weten wat zij van het idee vinden om de ai chat uitklapbaar fixed op de site te hebben vinden. Ik wil weten of zij een idee hebben hoe belangrijk accesibility voor hun doelgroep is.
 
+## Sprint 2
+
+10/11
+- 3 dingen die ik vandaag heb geleerd: Dat een huisstijl, volledig consistent doorgevoerd wordt in het bedrijf. Hoe je een interface inventory maakt. Om componenten aan een sitemap toe te voegen voor meer diepgang en overzicht.
+- https://studiodumbar.com/work/transavia - https://zeroheight.com/726f8c765/p/85c5a1-colors/b/02439b
+
+
 ### Handige links
 - link met alle html elementen enz. https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements
 - link om html te checken. https://validator.w3.org/nu/
 - css grid generator. https://cssgrid-generator.netlify.app/
 - kijk hoeveel pixels breed je scherm is. https://whatismyviewport.com/
 - Hoe deel je je html in. https://css-tricks.com/how-to-section-your-html/
-
+- https://studiodumbar.com/work/transavia
 
