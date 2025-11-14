@@ -109,6 +109,16 @@ quizout
 - 3 dingen die ik vandaag heb geleerd: Dat een huisstijl, volledig consistent doorgevoerd wordt in het bedrijf. Hoe je een interface inventory maakt. Om componenten aan een sitemap toe te voegen voor meer diepgang en overzicht.
 - https://studiodumbar.com/work/transavia - https://zeroheight.com/726f8c765/p/85c5a1-colors/b/02439b
 
+12/11
+- 3 dingen die ik vandaag heb geleerd: Een gezamelijke sheet in mijn eigen project laden. Dat <style> het dominants is. Dat het belangrijk is om custom properties beschrijvend te maken en niet bijvoorbeeld gewoon de kleur zeggen.
+- https://css-tricks.com/a-complete-guide-to-custom-properties/ , https://css-tricks.com/css-cascade-layers/
+- In deze nieuwe CSS feature ga ik mij meer verdiepen: @layers
+
+14/11
+- Ik heb feedback gegeven over foute classnames, custom properties namen.
+- Ik ga de sans-serif achter de originele font als backup.
+- ik ga deze issues voor volgende maandag verbeteren.
+
 
 ### Handige links
 - link met alle html elementen enz. https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements
