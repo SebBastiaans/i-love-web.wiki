@@ -119,6 +119,16 @@ quizout
 - Ik ga de sans-serif achter de originele font als backup.
 - ik ga deze issues voor volgende maandag verbeteren.
 
+17/11
+- 
+- basisregels voor goede leesbare teksten: font-size: 16px;, line-height: 1.4;, regel max 12 woorden
+- font stack = dat je meerder (fallback)fonts hebt zodat je voor verschillende browsers een font heb.
+- font-family: serif, sans-serif, monospace, Arial, helvetica
+- @font-face = om in je css een gedownloadde font toe te voegen.
+- hyphens = specificeert hoe woorden moeten worden afgebroken wanneer tekst over meerdere regels loopt.
+- Absolute length units = cm, px etc. Font-relative units= em, rem etc. viewport relative units = vw 
+- Ik ga het onderdeel "hoe lezen we" toepassen door de basisregels goed toe te passen
+
 
 ### Handige links
 - link met alle html elementen enz. https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements
