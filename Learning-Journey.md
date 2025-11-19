@@ -129,6 +129,18 @@ quizout
 - Absolute length units = cm, px etc. Font-relative units= em, rem etc. viewport relative units = vw 
 - Ik ga het onderdeel "hoe lezen we" toepassen door de basisregels goed toe te passen
 
+19/11
+
+1. Beantwoord deze vragen over formulieren in je Learning Journal:
+Maak een HTML file in je Learning Journal, noem het "form-types-and-attributes.html", voeg de vragen met de antwoorden toe. Maak per vraag een demo'tje om het te onderzoeken en te laten zien. Test bijvoorbeeld hoe het wel goed is en wat er gebeurt als je iets niet doet ...
+• Waarom heeft elke input een label nodig? - om het goed bruikbaar te maken voor de gebruiker.
+• Wat doe je met de attributen type, autocomplete, inputmode en enterkeyhint? - autocomplete hint dat een veld automatisch gevuld kan worden met bekende data. inputmode zorgt ervoor dat het juiste toetsenbord wordt laten zien voor telefoon en tablet. Enterkeyhint is voor digitale toestenborden, waarmee je een toets kunt veranderen. 
+• Wat doen fieldsets en legends in een formulier? - Met fieldset kun je meerdere inputs groeperen, met legends kun je de fieldset een titel geven.
+• Wat doen required, maxlength, min, max, step? - required zegt dat de input gevuld moet zijn. maxlength zegt hoelang het woord in de input mag zijn. Min en max zijn uit hoeveel de input bestaat. Step zegt per hoeveel je een stapje vooruit gaat.
+• Welke input pseudo-classes ken je nog niet? Maak met allemaal een demo'tje - :open, :in-range - :out-range.
+2. Voeg de DoD "Je hebt een formulier met verschillende formulier elementen ontworpen en gemaakt" toe aan Portflow.
+in de code te vinden.
+
 
 ### Handige links
 - link met alle html elementen enz. https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements
