@@ -24,3 +24,20 @@ Over toegankelijkheid.
 
 
 <img width="600" height="800" alt="Image" src="https://github.com/user-attachments/assets/36bbd3b6-68a0-4a07-90fa-ac0b4534d091" />
+
+
+## Trystian Offerman
+over werken met Styleguides, Design Systems en Componenten.
+
+Werkt nu voor Decathlon.
+e-commerce is georganiseerd in: upper funnel en lower funnel.
+per funnel zitten meerdere teams.
+in bijvoorbeeld zo'n team (product page team) zitten 6 frontend engineers.
+de frontend stack zijn: next.js, React, TS.
+
+design system
+plaats waar alle guidelines, herbruikbare componenten, modules en templates te vinden zijn.
+design tokens
+design system zorgt voor verbeterde samenwerking tussen design en development, ook is het goed voor de kwaliteit, accessibility, onboarding en training.
+
+Als je een component maakt zorg ervoor dat het: composible, flexible, accessible, themed, well doucmented, consistent, stable and predictable is.
