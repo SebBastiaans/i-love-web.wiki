@@ -41,3 +41,5 @@ design tokens
 design system zorgt voor verbeterde samenwerking tussen design en development, ook is het goed voor de kwaliteit, accessibility, onboarding en training.
 
 Als je een component maakt zorg ervoor dat het: composible, flexible, accessible, themed, well doucmented, consistent, stable and predictable is.
+
+![IMG_0109](https://github.com/user-attachments/assets/db6c7db5-fdd3-4c73-974f-0231d6aa362a)
