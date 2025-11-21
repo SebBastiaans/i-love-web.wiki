@@ -120,7 +120,6 @@ quizout
 - ik ga deze issues voor volgende maandag verbeteren.
 
 17/11
-- 
 - basisregels voor goede leesbare teksten: font-size: 16px;, line-height: 1.4;, regel max 12 woorden
 - font stack = dat je meerder (fallback)fonts hebt zodat je voor verschillende browsers een font heb.
 - font-family: serif, sans-serif, monospace, Arial, helvetica
@@ -130,7 +129,6 @@ quizout
 - Ik ga het onderdeel "hoe lezen we" toepassen door de basisregels goed toe te passen
 
 19/11
-
 1. Beantwoord deze vragen over formulieren in je Learning Journal:
 Maak een HTML file in je Learning Journal, noem het "form-types-and-attributes.html", voeg de vragen met de antwoorden toe. Maak per vraag een demo'tje om het te onderzoeken en te laten zien. Test bijvoorbeeld hoe het wel goed is en wat er gebeurt als je iets niet doet ...
 • Waarom heeft elke input een label nodig? - om het goed bruikbaar te maken voor de gebruiker.
@@ -140,6 +138,13 @@ Maak een HTML file in je Learning Journal, noem het "form-types-and-attributes.h
 • Welke input pseudo-classes ken je nog niet? Maak met allemaal een demo'tje - :open, :in-range - :out-range.
 2. Voeg de DoD "Je hebt een formulier met verschillende formulier elementen ontworpen en gemaakt" toe aan Portflow.
 in de code te vinden.
+
+21/11
+- maak je genoeg gebruik van de gezmelijke stylesheet? nog niet volledig want mis nog checkbox en textinput, maar heb wel al email en search input + article geimplementeerd.
+- Door in mijn document de border van de email input uit te zetten, maar die staat wel erop vanuit de gedeelde styleguide.
+- --font-size-title, --primary-background-color
+- jazeker, deze issues zijn aangemaakt en al verbeterd. https://github.com/scar055/look-and-feel-styleguide/issues/27
+
 
 
 ### Handige links
