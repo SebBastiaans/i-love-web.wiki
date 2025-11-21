@@ -103,7 +103,7 @@ quizout
 - Ik heb in mijn readme nu ook een screenshot toegevoegd om het duidelijk te laten zien. Ik heb nu ook vergelijkingen van hoe de code eerste was en hoe de code nu is, gemaakt in de readme.
 - Ik wil feedback over of de buttons op mijn site duidelijk zichtbaar zijn (color contrast). Ik wil weten wat zij van het idee vinden om de ai chat uitklapbaar fixed op de site te hebben vinden. Ik wil weten of zij een idee hebben hoe belangrijk accesibility voor hun doelgroep is.
 
-## Sprint 2
+## Sprint 4
 
 10/11
 - 3 dingen die ik vandaag heb geleerd: Dat een huisstijl, volledig consistent doorgevoerd wordt in het bedrijf. Hoe je een interface inventory maakt. Om componenten aan een sitemap toe te voegen voor meer diepgang en overzicht.
