@@ -145,6 +145,9 @@ in de code te vinden.
 - --font-size-title, --primary-background-color
 - jazeker, deze issues zijn aangemaakt en al verbeterd. https://github.com/scar055/look-and-feel-styleguide/issues/27
 
+26/11
+- Wat is je code vraag? Hoe zorg ik ervoor dat wanneer ik begin te typen in een input, er een chat (img/svg) open klapt? popover in CSS, of met JS
+
 
 
 ### Handige links
