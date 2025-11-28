@@ -148,7 +148,7 @@ in de code te vinden.
 26/11
 - Wat is je code vraag? Hoe zorg ik ervoor dat wanneer ik begin te typen in een input, er een chat (img/svg) open klapt? popover in CSS, of met JS 
 
-## Vragenlijst Sprint 4
+### Vragenlijst Sprint 4
 Ik weet hoe ik met GitHub iteratief kan werken, gebruik issues en sub-issues, en ik kan uitleggen wat een fork, clone, commit, push, pull, merge en conflict inhouden. 🤓 🍗 
  
 Ik weet van HTML wat elementen, tags en attributen zijn, en hoe ik mijn HTML kan valideren, en van CSS wat selectors, properties, values, units en combinators zijn. 🤓 
