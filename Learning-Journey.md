@@ -149,46 +149,46 @@ in de code te vinden.
 - Wat is je code vraag? Hoe zorg ik ervoor dat wanneer ik begin te typen in een input, er een chat (img/svg) open klapt? popover in CSS, of met JS 
 
 ### Vragenlijst Sprint 4
-Ik weet hoe ik met GitHub iteratief kan werken, gebruik issues en sub-issues, en ik kan uitleggen wat een fork, clone, commit, push, pull, merge en conflict inhouden. 🤓 🍗 
+1. Ik weet hoe ik met GitHub [iteratief](https://github.com/scar055/look-and-feel-styleguide/issues/27) kan werken, gebruik issues en sub-issues, en ik kan uitleggen wat een fork, clone, commit, push, pull, merge en conflict inhouden. 🤓
  
-Ik weet van HTML wat elementen, tags en attributen zijn, en hoe ik mijn HTML kan valideren, en van CSS wat selectors, properties, values, units en combinators zijn. 🤓 
- 
-Ik weet hoe ik Figma kan gebruiken om te variëren, hoe ik interactieve prototypes kan maken, en ik kan inschatten op welk moment ik verder ga in code. 🍗 
- 
-Ik weet alle Layout Modes in CSS en eigenschappen van elke te benoemen, kan van (onderdelen van) een ontwerp bepalen welke ik inzet, en ze toepassen en combineren. 😅 
- 
-Ik weet wat de WCAG richtlijnen zijn, hoe ik een WCAG audit met automatische en handmatige tests doe, en hoe ik testresultaten kan verwerken. 🍗  
- 
-Ik weet hoe ik met alleen HTML een prototype van (een deel van) een ontwerp maak, en waarom een robuust fundament belangrijk is, voordat ik volgende lagen toevoeg. 🍗 
- 
-Ik weet hoe ik Mobile First ontwerp en ontwikkel, hoe ik dat kan herkennen in mijn CSS, hoe CSS nesting hierbij kan helpen, en wat het voordeel is van deze manier. 🍗 
- 
-Ik weet verschillende regels voor leesbaarheid van tekst, hoe ik de typografie kan aanpassen met CSS, en welke properties en units ik wanneer in kan zetten. 🍗 
- 
-Ik weet hoe kleurcontrast te maken heeft met visuele hiërarchie én met toegankelijkheid, en hoe ik dit kan testen en verbeteren. 🍗 
- 
-Ik weet hoe ik een duidelijke Readme en Wiki kan opleveren, hoe ik Markdown hierin toe kan passen, hoe ik mijn werk aan een opdrachtgever presenteer tijdens een Sprint Review en hoe ik inhoudelijke feedback kan krijgen. 🤓 
- 
-Ik weet wat in CSS specificity, cascade en inheritance betekenen, en kan deze onderwerpen via een schets uitleggen aan iemand anders. 🤓 
- 
-Ik weet verschillende Gestalt wetten te benoemen en kan ze inzetten om ontwerpen beter (of slechter) te maken. 🤓 
- 
-Ik weet hoe ik in HTML formulieren en formulierelementen maak, hoe ik validatieregels in HTML attributen meegeef, hoe ik verschillende states kan stylen met CSS en wat het verschil is tussen een placeholder en een label. 🤓 
- 
-Ik weet wat Custom Properties in CSS zijn, waarom ze zo heten, hoe je ze gebruikt en dynamisch inzet, en hoe ze samenwerken met specificity, cascade en inheritance. 🤓 
- 
-Ik weet de basis van programmeren, zoals variabelen, functies, loops en data types, en ik weet wat het verschil is tussen een imperatieve taal en een declaratieve taal. 🫣
- 
-Ik weet wat keyframe animaties in CSS zijn, hoe je ze kunt gebruiken, hoe ze verschillen van transitions, en wanneer je wat inzet. 😅 
- 
-Ik weet het verschil tussen feedback en feedforward in een User Interface, hoe die samenwerken, en hoe duidelijke labels de User Interface beter kunnen maken. 🫣
- 
-Ik weet wat een gebruikerstest is, hoe je deze voorbereidt, en hoe je met een user story, testplan, scenario en observeren tot bruikbare testresultaten komt. 🫣
- 
-Ik weet hoe ik in JavaScript via het Document Object Model met querySelector, addEventListener en classList micro-interacties toe kan voegen aan mijn website. 🫣
- 
-Ik weet wat UI events en event properties zijn, hoe ik verschillende UI events in JavaScript kan gebruiken, en wat een callback functie is. 🫣
- 
+2. Ik weet van HTML wat elementen, tags en attributen zijn, en hoe ik mijn HTML kan [valideren](https://github.com/SebBastiaans/look-and-feel-corporate-identity/issues/11), en van [CSS](https://github.com/SebBastiaans/look-and-feel-corporate-identity/blob/main/style.css) wat selectors, properties, values, units en combinators zijn. 🤓 
+  
+3. Ik weet hoe ik Figma kan gebruiken om te variëren, hoe ik interactieve [prototypes](https://github.com/SebBastiaans/look-and-feel-corporate-identity/issues/22) kan maken, en ik kan inschatten op welk moment ik verder ga in code. 🤓  
+  
+4. Ik weet alle Layout Modes in CSS en eigenschappen van elke te benoemen, kan van (onderdelen van) een ontwerp bepalen [welke ik inzet](https://github.com/SebBastiaans/look-and-feel-corporate-identity/blob/df6f2c759100ccf18b5fa3b4fc51e47c9529d39d/style.css#L96-L108), en ze toepassen en combineren. 😅 
+  
+5. Ik weet wat de WCAG richtlijnen zijn,[ hoe ik een WCAG audit met automatische en handmatige tests doe](https://github.com/SebBastiaans/all-human-accessible-website/issues/16), en hoe ik testresultaten kan verwerken. 🍗  
+  
+6. Ik weet hoe ik met alleen HTML een prototype van (een deel van) een ontwerp maak, en waarom een robuust fundament belangrijk is, voordat ik volgende lagen toevoeg. 😅  
+  
+7. Ik weet hoe ik Mobile First ontwerp en ontwikkel, hoe ik dat kan herkennen in mijn CSS, hoe (https://github.com/SebBastiaans/look-and-feel-corporate-identity/blob/df6f2c759100ccf18b5fa3b4fc51e47c9529d39d/style.css#L96-L108) hierbij kan helpen, en wat het voordeel is van deze manier. 🍗 
+  
+8. Ik weet verschillende regels voor [leesbaarheid van tekst](https://github.com/scar055/look-and-feel-styleguide/blob/d1d1ea1ddd08525a9045b2cb6b716d5008bb39d6/styleguide-milledoni.css#L30-L39), hoe ik de typografie kan aanpassen met CSS, en welke properties en units ik wanneer in kan zetten. 🍗 
+  
+9. Ik weet hoe kleurcontrast te maken heeft met [visuele hiërarchie én met toegankelijkheid](https://github.com/SebBastiaans/all-human-accessible-website/issues/13), en hoe ik dit kan testen en verbeteren. 🍗 
+  
+10. Ik weet hoe ik een duidelijke [Readme](https://github.com/SebBastiaans/all-human-accessible-website) en [Wiki](https://github.com/SebBastiaans/i-love-web/wiki/Learning-Journey/) kan opleveren, hoe ik Markdown hierin toe kan passen, hoe ik mijn werk aan een opdrachtgever presenteer tijdens een [Sprint Review](https://github.com/SebBastiaans/look-and-feel-corporate-identity/issues/24) en hoe ik inhoudelijke feedback kan krijgen. 🤓 
+  
+11. Ik weet wat in CSS specificity, cascade en inheritance betekenen, en kan deze onderwerpen via een schets uitleggen aan iemand anders. 😓  
+  
+12. Ik weet verschillende [Gestalt wetten](https://github.com/SebBastiaans/look-and-feel-corporate-identity/issues/22) te benoemen en kan ze inzetten om ontwerpen beter (of slechter) te maken. 🤓 
+  
+13. Ik weet hoe ik in HTML formulieren en [formulierelementen](https://github.com/SebBastiaans/look-and-feel-corporate-identity/blob/df6f2c759100ccf18b5fa3b4fc51e47c9529d39d/contact.html#L23-L68) maak, hoe ik validatieregels in HTML attributen meegeef, hoe ik verschillende states kan stylen met CSS en wat het verschil is tussen een placeholder en een label. 🤓 
+  
+14. Ik weet wat [Custom Properties](https://github.com/scar055/look-and-feel-styleguide/blob/d1d1ea1ddd08525a9045b2cb6b716d5008bb39d6/styleguide-milledoni.css#L15-L39) in CSS zijn, waarom ze zo heten, hoe je ze gebruikt en dynamisch inzet, en hoe ze samenwerken met specificity, cascade en inheritance. 🤓 
+  
+15. Ik weet de basis van programmeren, zoals variabelen, functies, loops en data types, en ik weet wat het verschil is tussen een imperatieve taal en een declaratieve taal. 🫣
+  
+16. Ik weet wat keyframe animaties in CSS zijn, hoe je ze kunt gebruiken, hoe ze verschillen van transitions, en wanneer je wat inzet. 😅 
+  
+17. Ik weet het verschil tussen feedback en feedforward in een User Interface, hoe die samenwerken, en hoe duidelijke labels de User Interface beter kunnen maken. 🫣
+  
+18. Ik weet wat een gebruikerstest is, hoe je deze voorbereidt, en hoe je met een user story, testplan, scenario en observeren tot bruikbare testresultaten komt. 🫣
+  
+19. Ik weet hoe ik in JavaScript via het Document Object Model met querySelector, addEventListener en classList micro-interacties toe kan voegen aan mijn website. 🫣
+  
+20. Ik weet wat UI events en event properties zijn, hoe ik verschillende UI events in JavaScript kan gebruiken, en wat een callback functie is. 🫣
+  
 
 
 
