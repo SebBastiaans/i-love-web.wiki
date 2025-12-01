@@ -188,7 +188,12 @@ in de code te vinden.
 19. Ik weet hoe ik in JavaScript via het Document Object Model met querySelector, addEventListener en classList micro-interacties toe kan voegen aan mijn website. 🫣
   
 20. Ik weet wat UI events en event properties zijn, hoe ik verschillende UI events in JavaScript kan gebruiken, en wat een callback functie is. 🫣
-  
+
+## sprint 5
+
+01/12
+- Bedenk drie leervragen op basis van de stof vandaag. - Waarom is feedforward belangrijk? Welke css gebruik je om een item van buiten het scherm in het scherm laat sliden? Hoe schrijf je een User Story?
+- Welke JavaScript begrippen uit de vragenlijst ken je nog niet, en ga je via de JS-Fundamentals deeltaak oefenen? - classlist micro-interacties, callback functie, document object model.   
 
 
 
