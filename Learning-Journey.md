@@ -195,6 +195,9 @@ in de code te vinden.
 - Bedenk drie leervragen op basis van de stof vandaag. - Waarom is feedforward belangrijk? Welke css gebruik je om een item van buiten het scherm in het scherm laat sliden? Hoe schrijf je een User Story?
 - Welke JavaScript begrippen uit de vragenlijst ken je nog niet, en ga je via de JS-Fundamentals deeltaak oefenen? - classlist micro-interacties, callback functie, document object model.   
 
+03/12
+- Ik heb op mijn website nu met javaScript gemaakt dat er een article uitklapt wanneer ik op een button klik.
+- Ik ben bezig met stap 4. basic functions 2.
 
 
 ### Handige links
