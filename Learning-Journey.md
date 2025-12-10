@@ -199,6 +199,13 @@ in de code te vinden.
 - Ik heb op mijn website nu met javaScript gemaakt dat er een article uitklapt wanneer ik op een button klik.
 - Ik ben bezig met stap 4. basic functions 2.
 
+10/12
+- Ik wist het [3 stappenplan](https://github.com/fdnd-task/fix-the-flow-interactive-website/blob/main/docs/programming-user-interaction.md) van JS niet. 
+- Ik ga nog toevoegen dat ik de chat kan openen met enter knop.
+- mijn favoriete browser is Brave want dan kan ik zonder ads op illegale streaming sites, voor voetbal en films.
+- Waarom denk je dat het goed is voor eindgebruikers dat er meerdere browsers bestaan? Zodat er concurrentie is, en de browser steeds fijner worden.
+
+
 
 ### Handige links
 - link met alle html elementen enz. https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements
