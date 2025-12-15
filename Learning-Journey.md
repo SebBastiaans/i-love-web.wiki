@@ -210,6 +210,14 @@ in de code te vinden.
 - Bij de user test ging het goed dat de testpersonen meteen wisten waar ze de interactie moesten zoeken. Volgende keer kan ik in mijn notities beter alles noteren dan alleen de tips en tops. Alle bewegingen.
 - Tweede usertest ging ook goed, alleen is de close btn kapot gegaan, dus dat moet gefixt worden.
 
+15/12
+- 3 studievragen over navigeren en label.
+1. Leg uit wat het verschil is tussen feedback en feedforward binnen webnavigatie. Geef van beide twee concrete voorbeelden van elementen op een website.
+2. Op een website wordt een hamburger-icoon zonder label gebruikt voor het menu. Gebruikers klikken hier nauwelijks op en raken in de war. Noem twee verbeteringen die je kunt toepassen om de navigatie duidelijker te maken.
+3. Je ziet op een website de volgende knoppen naast elkaar staan: OK, Versturen, Bevestigen. Leg uit waarom dit geen goede labels zijn volgens de principes van goede labels.
+
+- Ik heb geleerd dat ik meer label moet gebruiken voor icoontjes. https://github.com/SebBastiaans/fix-the-flow-interactive-website/issues/2
+ 
 
 ### Handige links
 - link met alle html elementen enz. https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements
