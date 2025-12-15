@@ -205,6 +205,10 @@ in de code te vinden.
 - mijn favoriete browser is Brave want dan kan ik zonder ads op illegale streaming sites, voor voetbal en films.
 - Waarom denk je dat het goed is voor eindgebruikers dat er meerdere browsers bestaan? Zodat er concurrentie is, en de browser steeds fijner worden.
 
+12/12
+- Hoe ging het testen met een testpersoon? Ging denk ik wel goed, ook om mijn mond te houden. Wel vond ik het lastig want een paar mensen dachten dat Milledoni is om een cadeau op te zoeken, ipv suggestie voor een cadeau te krijgen.
+- Bij de user test ging het goed dat de testpersonen meteen wisten waar ze de interactie moesten zoeken. Volgende keer kan ik in mijn notities beter alles noteren dan alleen de tips en tops. Alle bewegingen.
+- Tweede usertest ging ook goed, alleen is de close btn kapot gegaan, dus dat moet gefixt worden.
 
 
 ### Handige links
