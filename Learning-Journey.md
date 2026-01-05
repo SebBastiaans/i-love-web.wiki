@@ -217,6 +217,13 @@ in de code te vinden.
 3. Je ziet op een website de volgende knoppen naast elkaar staan: OK, Versturen, Bevestigen. Leg uit waarom dit geen goede labels zijn volgens de principes van goede labels.
 
 - Ik heb geleerd dat ik meer label moet gebruiken voor icoontjes. https://github.com/SebBastiaans/fix-the-flow-interactive-website/issues/2
+
+
+## sprint 6
+
+5/1
+- Goede voornemens: Nieuwe technieken toepassen die ik zelf heb gevonden en geleerd.
+- Hoe gaan we elkaar helpen om samen beter te worden? 
  
 
 ### Handige links
