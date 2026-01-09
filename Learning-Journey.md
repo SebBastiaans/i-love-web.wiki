@@ -224,6 +224,11 @@ in de code te vinden.
 5/1
 - Goede voornemens: Nieuwe technieken toepassen die ik zelf heb gevonden en geleerd.
 - Hoe gaan we elkaar helpen om samen beter te worden? 
+
+9/1
+- heb je je projectboard al bijgewerkt?
+- Heb je door de Code/Design Review Huisstijl bij een andere groep verbeterpunten gevonden voor jouw eigen stylesheet.css? Nee niet perse, alleen dat ik het beste een apart bestand ervoor kan maken.
+- Weke CSS tip uit de video over 'better responsive webdesign' ga je toepassen in je project? Relative padding, relative font-size, relative img, (d)vh height en inert op hamburger menu.
  
 
 ### Handige links
