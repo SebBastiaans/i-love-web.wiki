@@ -229,6 +229,9 @@ in de code te vinden.
 - heb je je projectboard al bijgewerkt?
 - Heb je door de Code/Design Review Huisstijl bij een andere groep verbeterpunten gevonden voor jouw eigen stylesheet.css? Nee niet perse, alleen dat ik het beste een apart bestand ervoor kan maken.
 - Weke CSS tip uit de video over 'better responsive webdesign' ga je toepassen in je project? Relative padding, relative font-size, relative img, (d)vh height en inert op hamburger menu.
+
+12/1
+-
  
 
 ### Handige links
