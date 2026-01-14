@@ -232,6 +232,16 @@ in de code te vinden.
 
 12/1
 -
+
+14/1
+- 3 nieuwe CSS properties: 
+1. [view-transition-name](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/view-transition-name) De hele viewtransition API is nieuw voor mij.
+2. `matrix` is om [2D transformatie](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/transform-function/matrix)
+3. `:active` wanneer iets [geselecteerd](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors/:active) is
+
+- 2 Disney animaties die ik nog niet helemaal begrijp: staging en Exaggeration
+
+
  
 
 ### Handige links
