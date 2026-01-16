@@ -241,6 +241,11 @@ in de code te vinden.
 
 - 2 Disney animaties die ik nog niet helemaal begrijp: staging en Exaggeration
 
+16/1
+- Wat ging bij deze usertest beter? Het helemaal stil blijven tijdens de test ging beter.
+- 3 verbeterpunten uit usertest: 1. linkjes grotere font-size 2. color-contrast fixen 3. labels groter maken
+- Ik loop op schema.
+
 
  
 
