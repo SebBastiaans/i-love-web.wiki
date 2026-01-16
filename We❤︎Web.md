@@ -43,3 +43,7 @@ design system zorgt voor verbeterde samenwerking tussen design en development, o
 Als je een component maakt zorg ervoor dat het: composible, flexible, accessible, themed, well doucmented, consistent, stable and predictable is.
 
 ![IMG_0109](https://github.com/user-attachments/assets/db6c7db5-fdd3-4c73-974f-0231d6aa362a)
+
+## Marcel Fleuren
+<img width="450" height="800" alt="image" src="https://github.com/user-attachments/assets/d511bd04-e919-40e5-b219-be8b6b6e92e2" />
+
