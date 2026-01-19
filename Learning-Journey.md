@@ -246,6 +246,10 @@ in de code te vinden.
 - 3 verbeterpunten uit usertest: 1. linkjes grotere font-size 2. color-contrast fixen 3. labels groter maken
 - Ik loop op schema.
 
+19/1
+- Met welke codeconventies heb je nog moeite? Met naamgeving. Ik ben nog niet super consistent ermee. Ik moet 1 manier kiezen en niet afwijken.
+- Welke code vond je prettig lezen? geneste code vindt ik fijn lezen.
+- Hoeveel tijd zou je moeten inplannen tijdens een sprint voor het refactoren van je code? Ik denk een uur of 3, maar verdeeld over verschillende momenten zodat je steeds opnieuw feedback hebt en verbeterd.
 
  
 
