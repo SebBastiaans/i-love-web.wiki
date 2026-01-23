@@ -1,7 +1,7 @@
 
 ## 1. Methodisch handelen
 ### 1.1.1 Volgt binnen projecten de aangeboden fasering van de development-lifecycle.
-[Sprint 4 - Je hebt gestructureerd en iteratief aan de hand van issues de feedback van de opdrachtgever verwerkt en deze getest voor eindgebruikers](https://portfolio.drieam.app/portfolio/portfolio/collections/collection/204318/evidence/1714082/versions/latest)
+Ik heb iteratief gewerkt aan de hand van issues, de feedback van de opdrachtgever verwerkt en getest voor eindgebruikers.
 ### 1.1.2 Past aangeboden principes en standaarden op het gebied van frontend design en development toe voor een opdrachtgever.
 [Sprint 4 - Je hebt een formulier met verschillende formulier elementen ontworpen en gemaakt](https://portfolio.drieam.app/portfolio/portfolio/collections/collection/204318/evidence/1701973/versions/latest)
 [Sprint 4 - Je hebt gestructureerd en iteratief aan de hand van issues de feedback van de opdrachtgever verwerkt en deze getest voor eindgebruikers](https://portfolio.drieam.app/portfolio/portfolio/collections/collection/204318/evidence/1714082/versions/latest)
@@ -13,11 +13,11 @@
 
 ## 2. Samenwerken 
 ### 1.2.1 Werkt samen en laat zich hierbij begeleiden.
-[Sprint 4 - Je hebt met een team een styleguide ontworpen en een gedeelde stylesheet gemaakt](https://portfolio.drieam.app/portfolio/portfolio/collections/collection/204318/evidence/1714173/versions/latest)
+In sprint 4 heb ik met [mijn team](https://github.com/scar055/look-and-feel-styleguide/issues/1) een [styleguide](https://www.figma.com/design/lnL31QZgmx8gm0WhUI8fwI/interface-inventory-milledoni?node-id=0-1&t=zymyTSodz9FaleHN-1) en gezamelijke stylesheet gemaakt.
 ### 1.2.2 Draagt verantwoording voor eigen resultaten, geeft feedback binnen de squad en verwerkt ontvangen feedback.
-[Sprint 4 - Je hebt met een team een styleguide ontworpen en een gedeelde stylesheet gemaakt](https://portfolio.drieam.app/portfolio/portfolio/collections/collection/204318/evidence/1714173/versions/latest)
+In sprint 4 heb ik met [mijn team](https://github.com/scar055/look-and-feel-styleguide/issues/1) een [styleguide](https://www.figma.com/design/lnL31QZgmx8gm0WhUI8fwI/interface-inventory-milledoni?node-id=0-1&t=zymyTSodz9FaleHN-1) en gezamelijke stylesheet gemaakt.
 ### 1.2.3 Handelt respectvol naar anderen.
-[Sprint 4 - Je hebt met een team een styleguide ontworpen en een gedeelde stylesheet gemaakt](https://portfolio.drieam.app/portfolio/portfolio/collections/collection/204318/evidence/1714173/versions/latest)
+In sprint 4 heb ik met [mijn team](https://github.com/scar055/look-and-feel-styleguide/issues/1) een [styleguide](https://www.figma.com/design/lnL31QZgmx8gm0WhUI8fwI/interface-inventory-milledoni?node-id=0-1&t=zymyTSodz9FaleHN-1) en gezamelijke stylesheet gemaakt.
 
 ## 3. Communiceren
 ### 1.3.1 Luistert naar wat een ander zegt en neemt dit serieus.
@@ -41,3 +41,4 @@
 ### 1.5.1 Benoemt behandelde internationale ontwikkelingen in het vakgebied.
 ### 1.5.2 Maakt aangeboden en zelf gevonden materie eigen en gebruikt dit bij leertaken.
 ### 1.5.3 Toont beginnend inzicht in eigen capaciteiten en beperkingen en kan deze benoemen.
+In de vragenlijst die we hebben beantwoord in [Vragenlijst Sprint 4](https://github.com/SebBastiaans/i-love-web/wiki/Learning-Journey#vragenlijst-sprint-4) en [Vragenlijst Sprint 6](https://github.com/SebBastiaans/i-love-web/wiki/Learning-Journey#vragenlijst-sprint-6), toon ik inzicht over mijn eigen kunnen. Tussen beide vragenlijsten zie je verbetering.
