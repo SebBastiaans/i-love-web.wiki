@@ -47,3 +47,5 @@ Als je een component maakt zorg ervoor dat het: composible, flexible, accessible
 ## Marcel Fleuren
 <img width="450" height="800" alt="image" src="https://github.com/user-attachments/assets/d511bd04-e919-40e5-b219-be8b6b6e92e2" />
 
+Je start met veel uncertainty en weinig complexity, en je wilt eigenlijk weinig uncertainty hebben en de complexity ook laag houden.
+
