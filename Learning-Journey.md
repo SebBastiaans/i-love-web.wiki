@@ -303,7 +303,7 @@ in de code te vinden.
 - https://studiodumbar.com/work/transavia
 
 
-# Semester 1
+# Semester 2
 02/02
 - Hoe link je bestanden vanuit je _public_ map? met /.
 - Wanneer moet je je server herstarten? Wanneer je iets verandert in je liquid bestand.
