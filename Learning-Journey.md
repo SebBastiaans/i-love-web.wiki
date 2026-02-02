@@ -302,3 +302,14 @@ in de code te vinden.
 - Hoe deel je je html in. https://css-tricks.com/how-to-section-your-html/
 - https://studiodumbar.com/work/transavia
 
+
+# Semester 1
+02/02
+- Hoe link je bestanden vanuit je _public_ map? met /.
+- Wanneer moet je je server herstarten? Wanneer je iets verandert in je liquid bestand.
+- Wat moet je doen om je server te herstarten? npm start.
+- Heb je _syntax highlighting_ voor _liquid_ code aan staan? nog niet. Wil ik wel.
+- Hoe open je de _terminal_ met je keyboard? omhoog slepen, of control + `
+- Wat staat er in _node_modules_ map? allerlei packages.
+- welke _liquid_ filters heb je al gebruikt? person.name
+
