@@ -304,6 +304,7 @@ in de code te vinden.
 
 
 # Semester 2
+## sprint 7
 02/02
 - Hoe link je bestanden vanuit je _public_ map? met /.
 - Wanneer moet je je server herstarten? Wanneer je iets verandert in je liquid bestand.
