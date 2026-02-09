@@ -328,3 +328,6 @@ in de code te vinden.
 06/02
 Bevindingen uit code van andere tijden sprint review: Angel gebruikt [grid-area](https://github.com/Angelaaliyah12/connect-your-tribe-profile-card/blob/c43d03e05670f81b5d7fd5fd1cc09993e24217a0/public/profile.css#L15) om dingen te positioneren in een grid. Dit is nog wel handig om [goed te leren](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/grid-area). Bij Kate zag ik [position-anchor en position-area](https://github.com/Kitkatisvibing/connect-your-tribe-profile-card/blob/b2cf2edd6e212d2c42d1b1a3bfe62d8bd0f7df99/public/styles/style.css#L183-L184), [deze](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/position-area) [twee](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/position-anchor) heb ik nog niet eerder gezien. Leuk om in te verdiepen.
 
+09/02
+Belangrijke bronnen van vandaag: [Filters rules](https://directus.io/docs/guides/connect/filter-rules), [query parameters](https://directus.io/docs/guides/connect/query-parameters#filter).
+
