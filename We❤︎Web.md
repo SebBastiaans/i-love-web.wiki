@@ -58,5 +58,7 @@ Maakt een loop voor data.
 
 paging om data van een pagina niet te groot te laten worden. 
 
+test op je host. Maak ideeen zo dicht mogelijk bij het design.
+
 genau
 
