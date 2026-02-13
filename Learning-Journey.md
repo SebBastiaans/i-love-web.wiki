@@ -339,3 +339,8 @@ Belangrijke bronnen van vandaag: [Filters rules](https://directus.io/docs/guides
 - Wat versta je onder URL design, en nette URL's? consistentie en duidelijkheid.
 - Wat vind je lelijke URl's? Lange URL's in verschillende talen.
 
+13/02
+- Wat heb je geleerd tijdens deze code review? Dat ik zelf weet wat goede URL design is maar het niet goed heb toegepast.
+- Hoe is het om volgende week opnieuw te beginnen met een gezamelijke squadpage? exciting.
+- Wat wil je graag meenemen uit jouw huidige squadpage? De duiding van het sorteren.
+
