@@ -331,3 +331,11 @@ Bevindingen uit code van andere tijden sprint review: Angel gebruikt [grid-area]
 09/02
 Belangrijke bronnen van vandaag: [Filters rules](https://directus.io/docs/guides/connect/filter-rules), [query parameters](https://directus.io/docs/guides/connect/query-parameters#filter).
 
+11/02
+- Wat is query parameter? filter, sort, search, field.
+- op wat voor soort data kun je for loops gebruiken? iterabele data.
+- welke liquid tags ken je inmiddels? {% if ... %}{% else ... %}
+- welke liquid filters heb je al gebruikt? `_nnull`, `_starts_with`, `_contains`...
+- Wat versta je onder URL design, en nette URL's? consistentie en duidelijkheid.
+- Wat vind je lelijke URl's? Lange URL's in verschillende talen.
+
