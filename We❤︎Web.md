@@ -49,3 +49,14 @@ Als je een component maakt zorg ervoor dat het: composible, flexible, accessible
 
 Je start met veel uncertainty en weinig complexity, en je wilt eigenlijk weinig uncertainty hebben en de complexity ook laag houden.
 
+## Susan Lau
+
+englishhh met german accent
+
+Werkt met Twig ipv liquid.
+Maakt een loop voor data.
+
+paging om data van een pagina niet te groot te laten worden. 
+
+genau
+
