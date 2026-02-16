@@ -344,3 +344,9 @@ Belangrijke bronnen van vandaag: [Filters rules](https://directus.io/docs/guides
 - Hoe is het om volgende week opnieuw te beginnen met een gezamelijke squadpage? exciting.
 - Wat wil je graag meenemen uit jouw huidige squadpage? De duiding van het sorteren.
 
+16/02
+- Leg je tekening over HTTP en hoe de browser in jouw project met Directus communiceert uit. - HTTP fetch data uit mijn HTML, die data wordt via de server opgehaald uit Directus. Directus geeft dan via de server een antwoord terug aan de HTML, die gefetched wordt met HTTP.
+- Vergelijk met Julie Evans - Is ongeveer hetzelfde process, behalve dat wij het uit Directus database halen via de server.
+
+- Voorbeeld GET - [Hier](https://github.com/SebBastiaans/connect-your-tribe-squad-page/blob/32ee290135d15f16f5dfb767e05c87864b1389ce/server.js#L83-L112) zeg ik tegen de server welke data ik wil ophalen. Die rendert hem dan naar de toegewezen liquid bestand.
+- Voorbeeld POST - [Hier](https://github.com/SebBastiaans/connect-your-tribe-profile-card/blob/7d6cbee39c640ae9428f5edbc2788cf55676c3c9/server.js#L121-L146) stuur ik een post request naar de database en geef het mee als JSON string
