@@ -350,3 +350,30 @@ Belangrijke bronnen van vandaag: [Filters rules](https://directus.io/docs/guides
 
 - Voorbeeld GET - [Hier](https://github.com/SebBastiaans/connect-your-tribe-squad-page/blob/32ee290135d15f16f5dfb767e05c87864b1389ce/server.js#L83-L112) zeg ik tegen de server welke data ik wil ophalen. Die rendert hem dan naar de toegewezen liquid bestand.
 - Voorbeeld POST - [Hier](https://github.com/SebBastiaans/connect-your-tribe-profile-card/blob/7d6cbee39c640ae9428f5edbc2788cf55676c3c9/server.js#L121-L146) stuur ik een post request naar de database en geef het mee als JSON string
+
+### Vragenlijst sprint 7
+1. Ik kan uitleggen wat NodeJS, Express en Liquid zijn, hoe die samenwerken, en hoe ik daarmee lokaal een server kan maken 😅
+2. Ik weet wat het doel van package.json is, heb met npm packages geïnstalleerd en weet hoe ik die gebruik in mijn server code 😅
+3. Ik kan met commando’s in de terminal een <img width="414" height="65" alt="image" src="https://github.com/user-attachments/assets/b574ef16-7a53-4f12-8347-cc06939bdf82" /> en stoppen, en kan uitleggen wanneer herstarten nodig is 🤓
+4. Ik heb een strategie voor debuggen in NodeJS, en weet hoe ik console.log() in kan zetten en uit kan lezen op de server 😅
+5. Ik weet wat URLs zijn, en kan de verschillende onderdelen van een [URL](https://github.com/SebBastiaans/connect-your-tribe-squad-page/issues/1#issuecomment-3883900854) benoemen en gebruiken 🤓
+6. Ik weet wat in Express routes en route parameters zijn, en ik kan [zelf een nieuwe route](https://github.com/SebBastiaans/connect-your-tribe-squad-page/blob/32ee290135d15f16f5dfb767e05c87864b1389ce/server.js#L83) aanmaken volgens mijn eigen URL ontwerp 😅
+7. Ik weet wat de [request en response](https://github.com/SebBastiaans/connect-your-tribe-squad-page/blob/32ee290135d15f16f5dfb767e05c87864b1389ce/server.js#L83) argumenten zijn binnen een route callback functie in Express, en welke ik waarvoor kan gebruiken 😅
+8. Ik weet wat een query parameter is, hoe ik die kan gebruiken in server-side code, en hoe ik die via links en formulieren kan veranderen 😅
+9. Ik snap wat HTTP is, kan het verschil tussen GET en POST methods uitleggen, en snap dat mijn NodeJS code zowel server als client is 🤓
+10. Ik weet wat een REST API is, wat valide JSON data is en kan JSON data fetchen van verschillende API endpoints 😅
+11. Ik kan data uit een REST API [filteren](https://github.com/SebBastiaans/connect-your-tribe-squad-page/blob/32ee290135d15f16f5dfb767e05c87864b1389ce/server.js#L94-L98), [sorteren](https://github.com/SebBastiaans/connect-your-tribe-squad-page/blob/32ee290135d15f16f5dfb767e05c87864b1389ce/server.js#L88) of doorzoeken door query parameters aan te passen 🤓
+12. Ik kan uitleggen wat Liquid doet, wat een view is, wat server-side rendering inhoudt en hoe ik [data aan een view meegeef](https://github.com/SebBastiaans/connect-your-tribe-squad-page/blob/32ee290135d15f16f5dfb767e05c87864b1389ce/views/index.liquid#L25-L29) om dynamische HTML te renderen 🤓
+13. Ik weet hoe ik in Liquid partials kan maken en [gebruiken](https://github.com/SebBastiaans/connect-your-tribe-squad-page/blob/32ee290135d15f16f5dfb767e05c87864b1389ce/views/index.liquid#L1), en data mee kan geven aan partials 🤓
+14. Ik weet hoe ik verschillende [Liquid filters ](https://github.com/SebBastiaans/connect-your-tribe-squad-page/blob/32ee290135d15f16f5dfb767e05c87864b1389ce/views/index.liquid#L35-L39)toe kan passen en waar ik kan vinden hoe ze werken 😅
+15. Ik heb een strategie voor het debuggen van dynamische data in Liquid views met het json filter 🫣
+16. Ik weet wat control flow in Liquid is, en hoe ik [if](https://github.com/SebBastiaans/connect-your-tribe-squad-page/blob/32ee290135d15f16f5dfb767e05c87864b1389ce/views/index.liquid#L35-L39) en [for loops](https://github.com/SebBastiaans/connect-your-tribe-squad-page/blob/32ee290135d15f16f5dfb767e05c87864b1389ce/views/index.liquid#L25) kan gebruiken in een Liquid view 😅
+17. Ik weet wat variabelen, objects, functions, keywords, arrays, strings, statements en expressions zijn in JavaScript 😅
+18. Ik snap wat de async en await keywords doen in JavaScript code, en wat die te maken hebben met promises 🫣
+19. Ik begrijp het verschil tussen client-side JS en server-side JS en kan uitleggen waarom JS in browsers onbetrouwbaarder is dan NodeJS 🫣
+20. Ik kan gebruikers via een formulier data met een POST naar mijn server laten sturen, dit bewaren in een variabele en gebruiken in views 😅
+21. Ik kan naar de server gePOSTe formulier data bewaren in een REST API en weet die weer terug te vinden via een filter 🫣
+22. Ik weet hoe ik Content First en mock data in kan zetten om snel een HTML prototype te maken met server-side code 🫣
+23. Ik weet hoe ik verschillende UI [states](https://github.com/IsaacEswa/connect-your-tribe-team-squad-page/blob/b3d7352d43d78c1cde3690c7db44eb2f5a61d49f/public/styles/style.css#L69-L71) uit de UI [stack](https://github.com/IsaacEswa/connect-your-tribe-team-squad-page/blob/b3d7352d43d78c1cde3690c7db44eb2f5a61d49f/public/styles/style.css#L208-L212) kan verwerken in mijn views, en hoe ik daarin feedforward en feedback mix 🤓
+24. Ik weet dat ik niet weet hoeveel verschillende devices, operating systems, browsers, versies en varianten daarvan er in gebruik zijn en wat dat betekent voor testen 🤓
+25. Ik weet [wat](https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement) Progressive Enhancement betekent, en ken minimaal vijf strategieën om dat toe te passen in mijn HTML, CSS en JS, waaronder feature detection 😅
