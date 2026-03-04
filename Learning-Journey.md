@@ -377,3 +377,31 @@ Belangrijke bronnen van vandaag: [Filters rules](https://directus.io/docs/guides
 23. Ik weet hoe ik verschillende UI [states](https://github.com/IsaacEswa/connect-your-tribe-team-squad-page/blob/b3d7352d43d78c1cde3690c7db44eb2f5a61d49f/public/styles/style.css#L69-L71) uit de UI [stack](https://github.com/IsaacEswa/connect-your-tribe-team-squad-page/blob/b3d7352d43d78c1cde3690c7db44eb2f5a61d49f/public/styles/style.css#L208-L212) kan verwerken in mijn views, en hoe ik daarin feedforward en feedback mix 🤓
 24. Ik weet dat ik niet weet hoeveel verschillende devices, operating systems, browsers, versies en varianten daarvan er in gebruik zijn en wat dat betekent voor testen 🤓
 25. Ik weet [wat](https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement) Progressive Enhancement betekent, en ken minimaal vijf strategieën om dat toe te passen in mijn HTML, CSS en JS, waaronder feature detection 😅
+
+## sprint 8
+04/03
+- uitleg termen:
+1. Object - bevat informatie
+2. array - lijst van objecten en dingen
+3. key - data component met date erin.
+4. value - waarde van de key
+5. string - tekst
+6. number - nummer
+7. boolean - true or false
+8. null - waarde niet ingevuld.
+
+- 
+<img width="577" height="336" alt="image" src="https://github.com/user-attachments/assets/cbbeefc0-50d0-46d9-a993-ab6ad5156c52" />
+"object" is data, daarin zit een "array" met "objects", dan is bijvoorbeeld de "key" id dan de "value" 1
+
+- uitleg abstracte begrippen:
+1. nested - Hoe de JSON in elkaar zit
+2. schema - idk
+3. parse - vertalen code
+4. serialize - 
+5. encode - naar JSON data omzetten
+6. decode - van JSON data omzetten
+7. payload - De data die je verstuurd naar de server
+8. API - 
+9. request -
+10. response -
