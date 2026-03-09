@@ -405,3 +405,22 @@ Belangrijke bronnen van vandaag: [Filters rules](https://directus.io/docs/guides
 8. API - 
 9. request -
 10. response -
+
+09/03
+Waar leg ik de grens qua nette URLs? 
+consistentie hackable
+
+Wat heeft het driestappenplan te maken met server-side rendering en callbacks?
+Als je in Express een route hebt aangemaakt voor een bepaald request, zal NodeJS de bijbehorende (callback) functie uitvoeren. Binnen zo'n functie kun je alles doen wat je maar kunt bedenken.
+
+Welke van de 3 manieren van routes aanmaken heb je al gebruikt?
+strings paths en route parameters.
+
+Wat zou je in jouw project nog anders dan HTML als response kunnen sturen?
+het huidige path
+
+Wat moet een goede 404 pagina volgens jou bevatten?
+Een duidelijk bericht van de error.
+
+Welke bron ga je raadplegen om meer over regular expressions te leren?
+[MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_expressions)
