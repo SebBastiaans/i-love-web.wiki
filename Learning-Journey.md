@@ -444,3 +444,8 @@ reverse - past de volgorde van items in een array aan
 at_least - geeft een minimum aan een getal
 <img width="915" height="178" alt="image" src="https://github.com/user-attachments/assets/d9969071-2bab-41f4-9d1a-89e34ee59d8d" />
 3. reverse
+
+checkout:
+- Ik gebruik [Array notatie](https://github.com/SebBastiaans/server-side-rendering-server-side-website/blob/cdb8f364fb3e763e5ecd29f489c65c140736e43f/server.js#L171-L184) om Directus data op te halen.
+- Ik heb alle experimenten op 2 na gedaan.
+- van de 51 heb ik heb ik 3 filters gebruikt.
