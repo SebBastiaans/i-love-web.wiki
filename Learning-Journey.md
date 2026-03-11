@@ -424,3 +424,23 @@ Een duidelijk bericht van de error.
 
 Welke bron ga je raadplegen om meer over regular expressions te leren?
 [MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_expressions)
+
+11/03
+
+Directus filters
+<img width="1020" height="330" alt="image" src="https://github.com/user-attachments/assets/66c56c5f-f4cf-4012-93b8-f7e46db02679" />
+1. https://fdnd.directus.app/items/person/?sort=name
+2. https://fdnd.directus.app/items/person/?filter[name][_starts_with]=D
+3. https://fdnd.directus.app/items/person/?filter[name][_starts_with]=D,K
+4. https://fdnd.directus.app/items/person/?filter[name][birthdate][_null]
+5. 4. https://fdnd.directus.app/items/person/?filter[name][birthdate]=2002
+6. 4. https://fdnd.directus.app/items/person/?filter[fav_tag]
+
+Liquid filters
+Truncate - zorgt voor maximaal aantal charactars, daarna worden het 3 puntjes
+upcase - zorgt voor hoofdletters
+date - pas de weergave van je datum aan
+reverse - past de volgorde van items in een array aan
+at_least - geeft een minimum aan een getal
+<img width="915" height="178" alt="image" src="https://github.com/user-attachments/assets/d9969071-2bab-41f4-9d1a-89e34ee59d8d" />
+3. reverse
