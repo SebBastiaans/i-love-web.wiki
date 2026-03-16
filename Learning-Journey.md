@@ -449,3 +449,8 @@ checkout:
 - Ik gebruik [Array notatie](https://github.com/SebBastiaans/server-side-rendering-server-side-website/blob/cdb8f364fb3e763e5ecd29f489c65c140736e43f/server.js#L171-L184) om Directus data op te halen.
 - Ik heb alle experimenten op 2 na gedaan.
 - van de 51 heb ik heb ik 3 filters gebruikt.
+
+16/03
+- Hoe lang deed je vandaag een low-fi idee schets van de POST interactie? - 10 minuten
+- Hoe lang deed je over de Wireflow met breakdown van de interactie? - 1 uur
+- Hoe lang doe je over het bouwen van de functionaliteit in HTML en server-side rendering van de interactie? - 2 dagen
