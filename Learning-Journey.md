@@ -450,7 +450,18 @@ checkout:
 - Ik heb alle experimenten op 2 na gedaan.
 - van de 51 heb ik heb ik 3 filters gebruikt.
 
+
+## sprint 9
 16/03
 - Hoe lang deed je vandaag een low-fi idee schets van de POST interactie? - 10 minuten
 - Hoe lang deed je over de Wireflow met breakdown van de interactie? - 1 uur
 - Hoe lang doe je over het bouwen van de functionaliteit in HTML en server-side rendering van de interactie? - 2 dagen
+
+23/03
+- Welke enhancement strategien zijn er en welke heb je al? De Cascade, Feature detection in CSS: @supports, Media Queries in CSS: @media, Feature detection in JS, Verberg UI waar je JavaScript voor nodig hebt, en toon deze met JavaScript, Gebruik binnen HTML zelf Progressive Enhancement, Polyfills. Ik heb al cascade gebruikt.
+- Welke UI component ga je komenden woensdag bespreken? En welke volgende week woensdag? SwitchControl, Favorieten picker.
+- Onderzoek uit je project drie CSS technieken waar je over twijfelt met CanIUse: 
+<img width="1470" height="841" alt="image" src="https://github.com/user-attachments/assets/f3093b89-3aac-4cd5-9da9-0847b9dc2349" />
+<img width="1467" height="783" alt="image" src="https://github.com/user-attachments/assets/a56b68f5-0b07-4f11-aa7b-5ced9deef649" />
+<img width="1462" height="795" alt="image" src="https://github.com/user-attachments/assets/c42c5642-05bb-4a7d-9089-4588d9ddb90e" />
+
