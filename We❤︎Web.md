@@ -62,3 +62,11 @@ test op je host. Maak ideeen zo dicht mogelijk bij het design.
 
 genau
 
+## Bram Duvigneau
+
+Heeft USP in de markt.
+
+Waymo toegankelijkheid
+
+komen apps voor meta bril.
+
