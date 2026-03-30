@@ -465,3 +465,10 @@ checkout:
 <img width="1467" height="783" alt="image" src="https://github.com/user-attachments/assets/a56b68f5-0b07-4f11-aa7b-5ced9deef649" />
 <img width="1462" height="795" alt="image" src="https://github.com/user-attachments/assets/c42c5642-05bb-4a7d-9089-4588d9ddb90e" />
 
+25/03
+- Wanneer ga je het volgende UI component maken? in het weekend.
+
+30/03
+- Welke User preference media features ga jij toepassen in jouw project? Ik ga 'prefers-reduced-motion' gebruiken en wil ook gaan kijken naar 'prefers-contrast' of 'prefers-color-scheme'
+- Welke UI component van de deeltaak ga je woensdag bespreken? de switch.
+
