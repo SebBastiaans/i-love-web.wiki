@@ -1,6 +1,6 @@
 
 # 1. Methodisch handelen
-## 2.1.1 
+## 2.1.1 Kiest binnen projecten passende fases van de development-lifecycle.
 ### Kiest binnen projecten passende fases van de development-lifecycle.
 
 
