@@ -499,3 +499,50 @@ checkout:
 1. Ik weet dat ik niet weet hoeveel verschillende devices, operating systems, browsers, versies en varianten daarvan er in gebruik zijn en wat dat betekent voor testen. 🤓
 1. Ik weet wat Progressive Enhancement betekent, en ken minimaal vijf strategieën om dat toe te passen in mijn HTML, CSS en JS, waaronder feature detection. 🤓
 
+# Semester 3
+## sprint 10
+22/04
+Quiz: Frontend Performance
+1. Wat zijn Assets optimizations en noem een voorbeeld?
+Optimalisaties aan de bestanden zelf. Voorbeeld: afbeeldingen in moderne formaten zoals WebP of AVIF.
+2. Wat zijn Build optimizations en noem voorbeelden?
+Optimalisaties tijdens het bouwproces. Voorbeelden: minifying (code verkleinen) en script concatenation (scripts samenvoegen).
+3. Wat zijn Delivery optimizations en noem voorbeelden?
+Optimalisaties bij het afleveren van bestanden. Voorbeelden: defer (scripts uitstellen) en lazy loading (pas laden als nodig).
+4. Wat betekent CSR, SSR, SSR+CSR?
+
+CSR = Client-Side Rendering (browser rendert de pagina)
+SSR = Server-Side Rendering (server stuurt kant-en-klare HTML)
+SSR+CSR = Hybride aanpak (hydration)
+
+5. Wat is LCP, INP, CLS?
+
+LCP (Largest Contentful Paint): hoe snel het grootste element zichtbaar is. Voorbeeld: hero-afbeelding.
+INP (Interaction to Next Paint): hoe snel de pagina reageert op input. Voorbeeld: klikken op een knop.
+CLS (Cumulative Layout Shift): hoeveel de pagina onverwacht verschuift. Voorbeeld: een afbeelding zonder vaste afmetingen.
+
+6. Waardoor kan je een Layout Shift krijgen? Hoe voorkom je het?
+Door elementen zonder vaste afmetingen (bijv. afbeeldingen, advertenties). Voorkomen: altijd width en height opgeven, of aspect-ratio gebruiken.
+7. Wat is performance optimalisatie? (antwoord: nerdy)
+De praktijk van het systematisch meten, analyseren en verbeteren van laad- en uitvoeringssnelheid van een webapplicatie.
+8. Wat is de render tree?
+Een combinatie van de DOM en CSSOM die de browser opbouwt om te bepalen wat er daadwerkelijk gerenderd moet worden.
+9. Hoe kan je in Directus een ander formaat genereren?
+Via de Directus Assets API door een format-parameter mee te geven in de URL (bijv. ?format=webp).
+10. Hoe kan je in Directus een plaatje kleiner in MB's maken?
+Via de Assets API met parameters zoals quality en width/height om het formaat en kwaliteit te verlagen.
+11. Aan welke HTML elementen kan je het loading attribute meegeven?
+<img> en <iframe>.
+12. Welke values kan je meegeven aan het loading attribute?
+lazy (uitgesteld laden) en eager (direct laden).
+13. Wat doet het fetchpriority attribute?
+Geeft aan hoe prioritair een resource geladen moet worden: high, low, of auto. Handig om bijv. de LCP-afbeelding voorrang te geven.
+14. Hoe snel moet je interactie en animatie zijn voor een Instant Response?
+Onder de 100ms — dan voelt het direct/instant aan.
+15. Hoe lang is een Normal Delay en wanneer moet je een loader tonen?
+Tussen 100ms en 1 seconde. Boven de ~1 seconde toon je een loader zodat de gebruiker weet dat het systeem bezig is.
+16. Waarvoor gebruik je Ease-out animations voor Perceived Performance?
+Voor elementen die het scherm inkomen (bijv. modals, cards) — snel starten, langzaam stoppen voelt natuurlijk aan.
+17. Waarvoor gebruik je Ease-in animations voor Perceived Performance?
+Voor elementen die het scherm verlaten — langzaam starten, snel verdwijnen voelt vloeiend aan.
+
