@@ -573,3 +573,10 @@ Ik kan een UI leuker en prettiger maken, zonder de core functionaliteit uit het 
 Ik kan scroll-driven animations inzetten om de UI beter te maken 😅1
 Ik weet hoe ik verschillende vormen van feature detection in kan zetten in HTML, in CSS en in client-side JS 😅1
 
+## sprint 11
+20/05
+- view transitions zorgen voor een animatie/overloop van pun A naar punt B. Kan tussen pagina's maar ook op een pagina zelf
+- scroll driven animations zijn animatie die niet op tijd werken maar op scrollen, hoe ver je op de site bent.
+
+
+
