@@ -579,4 +579,7 @@ Ik weet hoe ik verschillende vormen van feature detection in kan zetten in HTML,
 - scroll driven animations zijn animatie die niet op tijd werken maar op scrollen, hoe ver je op de site bent.
 
 
+### omweg voor heading als je dat semantisch wel moet hebben, maar visueel niet perse. bijv voor `article` en `section`.
+https://www.a11yiseverything.com/articles/visually-hidden-css/ 
+
 
