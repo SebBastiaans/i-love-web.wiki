@@ -578,6 +578,7 @@ Voor elementen die het scherm verlaten — langzaam starten, snel verdwijnen voe
 - view transitions zorgen voor een animatie/overloop van pun A naar punt B. Kan tussen pagina's maar ook op een pagina zelf
 - scroll driven animations zijn animatie die niet op tijd werken maar op scrollen, hoe ver je op de site bent.
 
+## sprint 12
 ### Vragenlijst sprint 12. 47 punten.
 * Ik begrijp het verschil tussen client-side JavaScript en server-side JavaScript en wanneer ik welke het handigst in kan zetten 🤓2
 * Ik heb een strategie voor server-side JavaScript debuggen, voor client-side JavaScript debuggen, en voor Liquid code debuggen 😅1
