@@ -547,36 +547,63 @@ Voor elementen die het scherm inkomen (bijv. modals, cards) — snel starten, la
 Voor elementen die het scherm verlaten — langzaam starten, snel verdwijnen voelt vloeiend aan.
 
 ### Vragenlijst Sprint 10, 36 punten
-Ik begrijp het verschil tussen client-side JavaScript en server-side JavaScript en wanneer ik welke het handigst in kan zetten 🤓2
-Ik heb een strategie voor server-side JavaScript debuggen, voor client-side JavaScript debuggen, en voor Liquid code debuggen 😅1
-Ik kan [GET en POST routes](https://github.com/SebBastiaans/user-experience-enhanced-website/blob/c48cfa695b69608e49552fc4db795a088064e3bd/server.js#L87-L136) aanmaken en [request parameters ](https://github.com/SebBastiaans/user-experience-enhanced-website/blob/c48cfa695b69608e49552fc4db795a088064e3bd/server.js#L89)gebruiken 🤓2
-Ik kan server-side JSON data [fetchen uit een REST API](https://github.com/SebBastiaans/user-experience-enhanced-website/blob/c48cfa695b69608e49552fc4db795a088064e3bd/server.js#L21-L22) 🍦3
-Ik kan data uit een REST API [filteren, sorteren](https://github.com/SebBastiaans/user-experience-enhanced-website/blob/c48cfa695b69608e49552fc4db795a088064e3bd/server.js#L30-L33) en [zoeken via query parameters](https://github.com/SebBastiaans/user-experience-enhanced-website/blob/c48cfa695b69608e49552fc4db795a088064e3bd/server.js#L71) 🍦3
-Ik snap wat de async en await keywords doen in JavaScript code 🤓2
-Ik weet wat het doel is van een try/catch block en kan het [gebruiken](https://github.com/SebBastiaans/user-experience-enhanced-website/blob/c48cfa695b69608e49552fc4db795a088064e3bd/server.js#L128-L136) bij het parsen van JSON 😅1
-Ik kan met een [client-side fetch](https://github.com/SebBastiaans/user-experience-enhanced-website/blob/c48cfa695b69608e49552fc4db795a088064e3bd/views/partials/commentForm.liquid#L59-L62) een werkend formulier verrijken 🤓2
-Ik kan multi-page en single-page view transitions inzetten en aanpassen 😅1
-Ik kan verschillende manieren van [responsive images](https://github.com/SebBastiaans/user-experience-enhanced-website/blob/c48cfa695b69608e49552fc4db795a088064e3bd/views/nieuws.liquid#L27-L31) [uitleggen](https://github.com/users/SebBastiaans/projects/7/views/2?pane=issue&itemId=177120243&issue=SebBastiaans%7Cuser-experience-enhanced-website%7C13) en toepassen 😅1
-Ik weet hoe ik de resultaten van een [performance audit](https://github.com/SebBastiaans/user-experience-enhanced-website/issues/15) moet interpreteren en hoe ik performance problemen kan oplossen 🤓2
-Ik weet hoe ik met client-side JS de UX kan verbeteren, rekening houdend met progressive enhancement 🤓2
-Ik weet hoe ik binnen HTML, CSS en client-side JS nieuwe technieken toe kan passen, rekening houdend met oudere browsers 🤓2
-Ik weet wat objecten, arrays, strings, loops, variabelen, functies en parameters zijn, en kan die in JavaScript inzetten 😅1
-Ik weet wat geavanceerdere concepten in JavaScript zijn, zoals closures, promises, callbacks, scope en de event loop 😅1
-Ik kan via GitHub met feature branches werken, pull requests aanmaken, reviewen en mergen 😅1
-Ik weet hoe ik formulieren pro-actief kan valideren met client-side code 😅1
-Ik weet de eerste regel van ARIA, en wat dat betekent voor hoe ik HTML schrijf 🫣0
-Ik weet wat layout shifts zijn, door wat ze veroorzaakt worden, hoe ik ze kan meten en hoe ik ze kan oplossen 🤓2
-Ik weet wat de Core Web Vitals zijn, hoe ik die kan meten, en hoe ik de cijfers moet interpreteren 😅1
-Ik weet hoe perceived performance invloed heeft op de beleving van een gebruiker, en ik heb de ontwerp- en code vaardigheden om die toe te passen 🫣0
-Ik kan UI states in meerdere lagen van progressive enhancement inzetten om de UX te verbeteren 🤓2
-Ik kan een UI leuker en prettiger maken, zonder de core functionaliteit uit het oog te verliezen 😅1
-Ik kan scroll-driven animations inzetten om de UI beter te maken 😅1
-Ik weet hoe ik verschillende vormen van feature detection in kan zetten in HTML, in CSS en in client-side JS 😅1
+* Ik begrijp het verschil tussen client-side JavaScript en server-side JavaScript en wanneer ik welke het handigst in kan zetten 🤓2
+* Ik heb een strategie voor server-side JavaScript debuggen, voor client-side JavaScript debuggen, en voor Liquid code debuggen 😅1
+* Ik kan [GET en POST routes](https://github.com/SebBastiaans/user-experience-enhanced-website/blob/c48cfa695b69608e49552fc4db795a088064e3bd/server.js#L87-L136) aanmaken en [request parameters ](https://github.com/SebBastiaans/user-experience-enhanced-website/blob/c48cfa695b69608e49552fc4db795a088064e3bd/server.js#L89)gebruiken 🤓2
+* Ik kan server-side JSON data [fetchen uit een REST API](https://github.com/SebBastiaans/user-experience-enhanced-website/blob/c48cfa695b69608e49552fc4db795a088064e3bd/server.js#L21-L22) 🍦3
+* Ik kan data uit een REST API [filteren, sorteren](https://github.com/SebBastiaans/user-experience-enhanced-website/blob/c48cfa695b69608e49552fc4db795a088064e3bd/server.js#L30-L33) en [zoeken via query parameters](https://github.com/SebBastiaans/user-experience-enhanced-website/blob/c48cfa695b69608e49552fc4db795a088064e3bd/server.js#L71) 🍦3
+* Ik snap wat de async en await keywords doen in JavaScript code 🤓2
+* Ik weet wat het doel is van een try/catch block en kan het [gebruiken](https://github.com/SebBastiaans/user-experience-enhanced-website/blob/c48cfa695b69608e49552fc4db795a088064e3bd/server.js#L128-L136) bij het parsen van JSON 😅1
+* Ik kan met een [client-side fetch](https://github.com/SebBastiaans/user-experience-enhanced-website/blob/c48cfa695b69608e49552fc4db795a088064e3bd/views/partials/commentForm.liquid#L59-L62) een werkend formulier verrijken 🤓2
+* Ik kan multi-page en single-page view transitions inzetten en aanpassen 😅1
+* Ik kan verschillende manieren van [responsive images](https://github.com/SebBastiaans/user-experience-enhanced-website/blob/c48cfa695b69608e49552fc4db795a088064e3bd/views/nieuws.liquid#L27-L31) [uitleggen](https://github.com/users/SebBastiaans/projects/7/views/2?pane=issue&itemId=177120243&issue=SebBastiaans%7Cuser-experience-enhanced-website%7C13) en toepassen 😅1
+* Ik weet hoe ik de resultaten van een [performance audit](https://github.com/SebBastiaans/user-experience-enhanced-website/issues/15) moet interpreteren en hoe ik performance problemen kan oplossen 🤓2
+* Ik weet hoe ik met client-side JS de UX kan verbeteren, rekening houdend met progressive enhancement 🤓2
+* Ik weet hoe ik binnen HTML, CSS en client-side JS nieuwe technieken toe kan passen, rekening houdend met oudere browsers 🤓2
+* Ik weet wat objecten, arrays, strings, loops, variabelen, functies en parameters zijn, en kan die in JavaScript inzetten 😅1
+* Ik weet wat geavanceerdere concepten in JavaScript zijn, zoals closures, promises, callbacks, scope en de event loop 😅1
+* Ik kan via GitHub met feature branches werken, pull requests aanmaken, reviewen en mergen 😅1
+* Ik weet hoe ik formulieren pro-actief kan valideren met client-side code 😅1
+* Ik weet de eerste regel van ARIA, en wat dat betekent voor hoe ik HTML schrijf 🫣0
+* Ik weet wat layout shifts zijn, door wat ze veroorzaakt worden, hoe ik ze kan meten en hoe ik ze kan oplossen 🤓2
+* Ik weet wat de Core Web Vitals zijn, hoe ik die kan meten, en hoe ik de cijfers moet interpreteren 😅1
+* Ik weet hoe perceived performance invloed heeft op de beleving van een gebruiker, en ik heb de ontwerp- en code vaardigheden om die toe te passen 🫣0
+* Ik kan UI states in meerdere lagen van progressive enhancement inzetten om de UX te verbeteren 🤓2
+* Ik kan een UI leuker en prettiger maken, zonder de core functionaliteit uit het oog te verliezen 😅1
+* Ik kan scroll-driven animations inzetten om de UI beter te maken 😅1
+* Ik weet hoe ik verschillende vormen van feature detection in kan zetten in HTML, in CSS en in client-side JS 😅1
 
 ## sprint 11
 20/05
 - view transitions zorgen voor een animatie/overloop van pun A naar punt B. Kan tussen pagina's maar ook op een pagina zelf
 - scroll driven animations zijn animatie die niet op tijd werken maar op scrollen, hoe ver je op de site bent.
+
+### Vragenlijst sprint 12. 47 punten.
+* Ik begrijp het verschil tussen client-side JavaScript en server-side JavaScript en wanneer ik welke het handigst in kan zetten 🤓2
+* Ik heb een strategie voor server-side JavaScript debuggen, voor client-side JavaScript debuggen, en voor Liquid code debuggen 😅1
+* Ik kan [GET en POST routes](https://github.com/SebBastiaans/user-experience-enhanced-website/blob/c48cfa695b69608e49552fc4db795a088064e3bd/server.js#L87-L136) aanmaken en [request parameters ](https://github.com/SebBastiaans/user-experience-enhanced-website/blob/c48cfa695b69608e49552fc4db795a088064e3bd/server.js#L89)gebruiken 🤓2
+* Ik kan server-side JSON data [fetchen uit een REST API](https://github.com/SebBastiaans/user-experience-enhanced-website/blob/c48cfa695b69608e49552fc4db795a088064e3bd/server.js#L21-L22) 🍦3
+* Ik kan data uit een REST API [filteren, sorteren](https://github.com/SebBastiaans/user-experience-enhanced-website/blob/c48cfa695b69608e49552fc4db795a088064e3bd/server.js#L30-L33) en [zoeken via query parameters](https://github.com/SebBastiaans/user-experience-enhanced-website/blob/c48cfa695b69608e49552fc4db795a088064e3bd/server.js#L71) 🍦3
+* Ik snap wat de async en await keywords doen in JavaScript code 🤓2
+* Ik weet wat het doel is van een try/catch block en kan het [gebruiken](https://github.com/SebBastiaans/user-experience-enhanced-website/blob/c48cfa695b69608e49552fc4db795a088064e3bd/server.js#L128-L136) bij het parsen van JSON 🤓2
+* Ik kan met een [client-side fetch](https://github.com/SebBastiaans/user-experience-enhanced-website/blob/c48cfa695b69608e49552fc4db795a088064e3bd/views/partials/commentForm.liquid#L59-L62) een werkend [formulier verrijken](https://github.com/SebBastiaans/proof-of-concept/blob/main/public/scripts/client.js) 🍦3
+* Ik kan multi-page en single-page view transitions inzetten en aanpassen 😅1
+* Ik kan verschillende manieren van [responsive images](https://github.com/SebBastiaans/user-experience-enhanced-website/blob/c48cfa695b69608e49552fc4db795a088064e3bd/views/nieuws.liquid#L27-L31) [uitleggen](https://github.com/users/SebBastiaans/projects/7/views/2?pane=issue&itemId=177120243&issue=SebBastiaans%7Cuser-experience-enhanced-website%7C13) en [toepassen](https://github.com/SebBastiaans/proof-of-concept/blob/ec1a854d8a7cc125643f98db13a43e9992e79d57/views/partials/detail.liquid#L1-L28) 🤓2
+* Ik weet hoe ik [de resultaten](https://github.com/SebBastiaans/proof-of-concept/issues/2#issuecomment-4743397677) van een [performance audit](https://github.com/SebBastiaans/user-experience-enhanced-website/issues/15) moet interpreteren en hoe ik performance problemen kan oplossen 🍦3
+* Ik weet hoe ik met [client-side JS](https://github.com/SebBastiaans/proof-of-concept/blob/main/public/scripts/client.js) de UX kan verbeteren, rekening houdend met progressive enhancement 🤓2
+* Ik weet hoe ik binnen HTML, CSS en client-side JS nieuwe technieken toe kan passen, rekening houdend met oudere browsers 🤓2
+* Ik weet wat objecten, arrays, strings, loops, variabelen, functies en parameters zijn, en kan die in JavaScript inzetten 🤓2
+* Ik weet wat geavanceerdere concepten in JavaScript zijn, zoals closures, promises, callbacks, scope en de event loop 😅1
+* Ik kan via GitHub met [feature branches werken, pull requests aanmaken, reviewen en mergen](https://github.com/GijsNagtegaal/pleasurable-ui/issues/21) 🍦3
+* Ik weet hoe ik formulieren pro-actief kan valideren met client-side code 😅1
+* Ik weet de eerste regel van ARIA, en wat dat betekent voor hoe ik HTML schrijf 😅1
+* Ik weet wat layout shifts zijn, door wat ze veroorzaakt worden, hoe ik ze kan meten en hoe ik ze kan oplossen 🤓2
+* Ik weet wat de Core Web Vitals zijn, hoe ik die kan meten, en hoe ik de cijfers moet interpreteren 🤓2
+* Ik weet hoe perceived performance invloed heeft op de beleving van een gebruiker, en ik heb de ontwerp- en code vaardigheden om die toe te passen 😅1
+* Ik kan [UI states](https://github.com/SebBastiaans/proof-of-concept/blob/ec1a854d8a7cc125643f98db13a43e9992e79d57/public/scripts/client.js#L83-L90) in [meerdere lagen ](https://github.com/SebBastiaans/proof-of-concept/blob/ec1a854d8a7cc125643f98db13a43e9992e79d57/views/partials/quiz.liquid#L23-L28)van progressive enhancement inzetten om de UX te verbeteren 🤓2
+* Ik kan een UI leuker en prettiger maken, zonder de core functionaliteit uit het oog te verliezen 🤓2
+* Ik kan scroll-driven animations inzetten om de UI beter te maken 😅1
+* Ik weet hoe ik verschillende vormen van feature detection in kan zetten in HTML, in CSS en in client-side JS 😅1
 
 
 ### omweg voor heading als je dat semantisch wel moet hebben, maar visueel niet perse. bijv voor `article` en `section`.
