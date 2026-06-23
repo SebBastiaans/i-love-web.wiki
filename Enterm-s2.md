@@ -1,6 +1,6 @@
 
 # 1. Methodisch handelen
-## 2.1.1 Kiest binnen projecten passende fases van de development-lifecycle.
+## 2.1.1 > Kiest binnen projecten passende fases van de development-lifecycle.
 
 ## 2.1.2 Combineert aangeboden principes en standaarden op het gebied van frontend design en development om een oplossing voor een opdrachtgever te realiseren.
 
