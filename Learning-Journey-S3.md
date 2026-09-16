@@ -7,3 +7,18 @@
 * Hoe geef je jouw feedback? Losse issue voor elke fout, zodat het makkelijk verwerkt kan worden.
 * Hoe verwerk je ontvangen feedback? Door de issues aan je projectboard toe te wijzen, en het dan te plannen en uitvoeren.
 * Wat vond je van de code review met AI? We hadden weinig materiaal om te reviewen, maar hebben nog wel enkele fouten gevonden.
+
+### [Prioriteren](https://github.com/fdnd-task/your-tribe-for-life-squad-page/wiki/Prioriteren) 
+* Hoe helpt het schrijven van user stories je om vanuit de gebruiker te denken?
+* Hoe werkte planning poker in jullie team: was er discussie, en wat leer je daarvan?
+* Wat neem je mee uit deze workshop voor de volgende sprint?
+
+### [Core SvelteKit principes](https://github.com/fdnd-task/your-tribe-for-life-squad-page/wiki/Core-SvelteKit-principes)
+* Wat zijn sveltekit layouts en hoe kan je die toepassen in een web project?
+* Wat zijn componenten en hoe kan je die toepassen in een web project?
+* Hoe werkt de Directus SKD anders dan een fetch?
+
+### [Wrap-up](https://github.com/fdnd-task/your-tribe-for-life-squad-page/wiki/Wrap%E2%80%90up)
+* Hoe verschilde jouw conventies met die van de FDND Agency?
+* Welke conventies zou je willen toevoegen aan die van de FDND Agency? Schiet ook een issue in s.v.p.
+* Wat waren de belangrijkste punten uit de kampvuursessie?
