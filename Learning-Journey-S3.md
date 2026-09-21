@@ -25,7 +25,7 @@
 * Wat waren de belangrijkste punten uit de kampvuursessie?
 
 ## Sprint 14
-[Projectinrichting](https://github.com/fdnd-task/lose-your-head-the-client-case/wiki/Projectinrichting)
+### [Projectinrichting](https://github.com/fdnd-task/lose-your-head-the-client-case/wiki/Projectinrichting)
 * Wat zijn de onderdelen van de Scrum methodiek?
 * Hoe helpt Scrum jou in projectmanagement?
 * Wat is een sprint 0?
