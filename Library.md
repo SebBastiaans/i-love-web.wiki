@@ -21,3 +21,6 @@ https://www.a11yiseverything.com/articles/visually-hidden-css/
 
 # Wanneer gebruik je een alt attribuut op een `img`?
 Met [deze beslisboom](https://www.w3.org/WAI/tutorials/images/decision-tree/) kun je filter of je het op dat moment moet gebruiken of niet.
+
+# Typografie tool
+https://typescale.com/
